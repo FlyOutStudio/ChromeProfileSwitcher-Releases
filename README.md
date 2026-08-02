@@ -4,7 +4,9 @@ macOSのどの画面からでも `⌃⌥P` を押し、Google Chromeのプロフ
 
 ## ダウンロード
 
-[最新版をGitHub Releasesからダウンロード](https://github.com/FlyOutStudio/ChromeProfileSwitcher-Releases/releases/latest)
+### [⬇️ Chrome Profile Switcher v0.1.2（ZIP）をダウンロード](https://github.com/FlyOutStudio/ChromeProfileSwitcher-Releases/releases/download/v0.1.2/Chrome-Profile-Switcher-v0.1.2.zip)
+
+[リリース内容とSHA-256を確認する](https://github.com/FlyOutStudio/ChromeProfileSwitcher-Releases/releases/latest)
 
 ## 主な機能
 
